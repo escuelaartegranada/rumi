@@ -1,0 +1,6 @@
+{
+  "name": "Mates con Mía y Uri",
+  "description": "Aplicación educativa interactiva de matemáticas para 1º de Primaria, basada en la granja y situaciones reales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
